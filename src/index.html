@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Finder</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body
+    class="min-h-screen bg-slate-950 text-white flex items-center justify-center p-6"
+  >
+    <main class="w-full max-w-lg bg-slate-900 p-8 rounded-2xl shadow-xl">
+      <h1 class="text-3xl font-bold text-center mb-2">User Finder</h1>
+
+      <p class="text-slate-400 text-center mb-8">
+        Search for a user by their ID.
+      </p>
+
+      <div class="flex gap-3">
+        <input
+          type="number"
+          id="user-id"
+          placeholder="Enter user ID (1-10)"
+          class="flex-1 min-w-0 bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 outline-none focus:border-purple-500"
+        />
+
+        <button
+          id="search-btn"
+          class="bg-purple-600 hover:bg-purple-700 px-5 py-3 rounded-lg font-semibold transition"
+        >
+          Search
+        </button>
+      </div>
+
+      <div id="user-result" class="mt-8"></div>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
