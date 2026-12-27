@@ -18,7 +18,7 @@ searchButton.addEventListener('click', () => {
             }
             const user = await response.json();
             userResult.innerHTML = `
-               <div class="bg-slate-800 p-5 rounded-xl space-y-3">
+             <div class="bg-slate-800 border border-slate-700 p-5 rounded-xl space-y-3 shadow-lg">
                  <h2 class="text-xl font-bold text-purple-400">${user.name}</h2>
                  <p class="text-slate-300">Email: ${user.email}</p>
                  <p class="text-slate-300">City: ${user.address.city}</p>
