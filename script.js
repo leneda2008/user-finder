@@ -32,11 +32,9 @@ searchButton.addEventListener('click', () => {
         }
     }
     fetchUser();
-
-
-    userInput.addEventListener("keydown", (event) => {
+});
+ userInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") {
             searchButton.click();
         }
     });
-});
